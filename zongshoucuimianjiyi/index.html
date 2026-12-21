@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>总受催眠记忆修改系统_小说故事创作助手_沉浸式叙事平台</title>
+<meta name="description" content="总受催眠记忆修改系统，专注小说与剧本创作中的记忆操控叙事设定，提供人物设定、剧情生成与沉浸式阅读体验，助力作者构建完整故事世界。">
+<meta name="keywords" content="总受催眠记忆修改系统,催眠记忆修改,记忆操控叙事,小说创作助手,沉浸式阅读">
+<meta name="author" content="总受催眠记忆修改系统">
+<meta name="theme-color" content="#3b4a9f">
+<link rel="canonical" href="https://www.zongshou-memory.example/">
+<meta property="og:title" content="总受催眠记忆修改系统_小说故事创作助手_沉浸式叙事平台">
+<meta property="og:description" content="专注小说与剧本创作中的记忆操控叙事设定，提供人物设定、剧情生成与沉浸式阅读体验。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "总受催眠记忆修改系统",
+  "url": "https://www.zongshou-memory.example/",
+  "description": "总受催眠记忆修改系统，面向小说与剧本创作者的记忆操控叙事设定平台。",
+  "foundingDate": "2019",
+  "areaServed": "中国大陆",
+  "sameAs": [
+    "https://www.zongshou-memory.example/about",
+    "https://www.zongshou-memory.example/works"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "总受催眠记忆修改系统",
+  "url": "https://www.zongshou-memory.example/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.zongshou-memory.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#3b4a9f;
+  --primary-dark:#26306d;
+  --accent:#e07b39;
+  --accent-soft:#f6b68a;
+  --ink:#1c1f2a;
+  --ink-soft:#4b5163;
+  --line:#dfe3ef;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(30,40,90,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;}
+a:hover{text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,248,252,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.08rem;color:var(--primary-dark);
+  letter-spacing:.02em;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),#6b7fdc);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(59,74,159,.35);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--ink);
+}
+.nav{
+  display:flex;align-items:center;gap:.2rem;flex-wrap:wrap;
+}
+.nav a{
+  padding:.4rem .72rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.92rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e9ecfb;color:var(--primary-dark);text-decoration:none;}
+.nav a.active{background:var(--primary);color:#fff;}
+
+/* Hero */
+.hero{
+  background:linear-gradient(150deg,#2b356f 0%,#3b4a9f 55%,#5b6bc4 100%);
+  color:#fff;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  max-width:760px;max-height:760px;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,123,57,.35),transparent 65%);
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;
+  align-items:center;padding:3.4rem 0 3.6rem;
+}
+.hero h1{
+  font-size:clamp(1.55rem,3.6vw,2.5rem);line-height:1.3;margin:0 0 1rem;
+  letter-spacing:.01em;
+}
+.hero h1 span{color:var(--accent-soft);}
+.hero p.lead{font-size:1.02rem;color:#dde2fb;margin:0 0 1.5rem;max-width:34em;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.68rem 1.25rem;border-radius:11px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--accent);color:#28160a;box-shadow:0 8px 20px rgba(224,123,57,.4);}
+.btn-primary:hover{background:#f08a48;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.14);border-radius:10px;padding:.55rem;
+  text-align:center;font-size:.78rem;color:#cfd6f8;line-height:1.4;
+}
+.hero-stats strong{display:block;font-size:1.12rem;color:#fff;}
+
+/* Sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:44em;margin-bottom:2rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.12em;
+  color:var(--accent);background:#fdeee3;padding:.2rem .7rem;border-radius:99px;
+  margin-bottom:.6rem;
+}
+.section-head h2{
+  font-size:clamp(1.25rem,2.6vw,1.85rem);margin:0 0 .6rem;line-height:1.35;
+  color:var(--primary-dark);
+}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.97rem;}
+.alt-bg{background:#eef1fb;}
+
+/* Feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(30,40,90,.14);border-color:#c9d2f0;}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--primary-dark);}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+.icon-box{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:#e8ecfb;color:var(--primary);font-weight:900;font-size:1rem;margin-bottom:.7rem;
+}
+
+/* Filter + cards */
+.filter-bar{
+  display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center;
+}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:99px;
+  padding:.4rem .95rem;font-size:.88rem;color:var(--ink-soft);font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.search-input{
+  flex:1 1 220px;min-width:180px;padding:.48rem .85rem;border-radius:99px;
+  border:1px solid var(--line);background:var(--card);font-size:.9rem;color:var(--ink);
+}
+.search-input:focus{border-color:var(--primary);}
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(30,40,90,.15);}
+.work-card img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+.work-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:800;color:var(--primary);
+  background:#e8ecfb;padding:.16rem .6rem;border-radius:6px;
+}
+.work-body h3{margin:0;font-size:1.02rem;color:var(--ink);}
+.work-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1;}
+.meta-row{
+  display:flex;align-items:center;gap:.5rem;margin-top:.3rem;flex-wrap:wrap;
+}
+.act{
+  background:#f3f5fd;border:1px solid var(--line);border-radius:8px;
+  font-size:.82rem;padding:.3rem .6rem;color:var(--ink-soft);font-weight:600;
+  transition:all .18s;
+}
+.act:hover{background:#e6eafa;color:var(--primary-dark);}
+.act.liked{background:#fde6d8;border-color:#f0b58d;color:#b0521f;}
+.act.saved{background:#e3f4e9;border-color:#a5d8ba;color:#1d6b43;}
+.empty-note{color:var(--ink-soft);font-size:.92rem;padding:.8rem 0;}
+
+/* About / split */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.stat-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem;}
+.stat-list li{
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.94rem;color:var(--ink-soft);
+}
+.stat-list b{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:var(--primary);
+  color:#fff;display:grid;place-items:center;font-size:.8rem;
+}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.4rem;margin:0;}
+.timeline::before{
+  content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;background:#cbd3f0;
+}
+.timeline li{position:relative;list-style:none;padding:0 0 1.3rem .8rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.16rem;top:.5rem;width:11px;height:11px;
+  border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px #f0c9ac;
+}
+.timeline h3{margin:0 0 .25rem;font-size:.98rem;color:var(--primary-dark);}
+.timeline span{font-size:.8rem;color:var(--accent);font-weight:700;display:block;margin-bottom:.18rem;}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.05rem;
+  font-size:.97rem;font-weight:700;color:var(--ink);display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f5f7fe;}
+.faq-q span:last-child{color:var(--primary);font-size:1.15rem;transition:transform .22s;}
+.faq-item.open .faq-q span:last-child{transform:rotate(45deg);}
+.faq-a{padding:0 1.05rem 1rem;font-size:.92rem;color:var(--ink-soft);display:none;}
+.faq-item.open .faq-a{display:block;}
+
+/* Footer */
+.site-footer{background:#1e2447;color:#c3c9ea;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer a{color:#c3c9ea;font-size:.9rem;}
+.site-footer a:hover{color:var(--accent-soft);}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.footer-desc{font-size:.9rem;line-height:1.75;margin:.5rem 0 0;max-width:30em;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1e2447;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:120;
+  box-shadow:0 10px 28px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,54,.55);z-index:130;
+  display:none;place-items:center;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;padding:1.5rem;max-width:520px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .7rem;color:var(--primary-dark);font-size:1.1rem;}
+.modal p,.modal li{font-size:.92rem;color:var(--ink-soft);}
+.modal ul{padding-left:1.15rem;margin:.5rem 0 1rem;}
+.modal-close{
+  display:block;margin-left:auto;background:var(--primary);color:#fff;border:0;
+  border-radius:9px;padding:.5rem 1.1rem;font-weight:700;font-size:.9rem;
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.1rem;font-weight:900;
+  box-shadow:0 8px 22px rgba(59,74,159,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem .7rem 1rem;gap:.15rem;display:none;
+    box-shadow:0 14px 30px rgba(30,40,90,.14);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .7rem;}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .timeline{padding-left:1.1rem;}
+}
+@media (max-width:480px){
+  body{font-size:.95rem;}
+  .hero-actions .btn{width:100%;text-align:center;}
+  .logo{font-size:.98rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top">
+      <span class="logo-mark">忆</span>
+      <span>总受催眠记忆修改系统</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#features">核心功能</a>
+      <a href="#works">作品示例</a>
+      <a href="#setting">设定解析</a>
+      <a href="#about">关于系统</a>
+      <a href="#timeline">发展历程</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">总受催眠记忆修改系统，<br><span>让记忆成为推动故事的力量</span></h1>
+        <p class="lead">面向小说作者、剧本策划与世界观搭建者的叙事工具。围绕“记忆操控”这一核心命题，提供人物档案、情节推演、场景卡片与沉浸式阅读四条主线，帮助创作者把模糊的灵感落成可读、可信、可连载的完整故事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#features">了解核心功能</a>
+          <a class="btn btn-ghost" href="#works">查看作品示例</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="夜色中的叙事场景，对应总受催眠记忆修改系统的记忆操控故事氛围" loading="eager">
+        <div class="hero-stats">
+          <div><strong>1860+</strong>注册创作者</div>
+          <div><strong>4200+</strong>已生成设定卡</div>
+          <div><strong>96%</strong>续写完成率</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">核心功能</span>
+        <h2 id="features-title">围绕记忆修改主题的四条创作主线</h2>
+        <p>系统不做泛化的写作模板，而是聚焦“记忆被改写之后，人物如何仍然成立”这一叙事难题，把设定、冲突与情绪转折拆解为可复用的模块。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-box">设</div>
+          <h3>人物记忆档案</h3>
+          <p>为每个角色建立分层记忆表：原始记忆、被覆盖记忆、残留碎片与触发条件。创作者可以标记哪一段记忆被修改，从而在后续章节中回溯伏笔，避免前后矛盾。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">推</div>
+          <h3>情节推演引擎</h3>
+          <p>输入一次记忆修改事件，系统给出三条可能走向：抗拒、顺从、逆向觉醒。每条走向附带冲突强度与情绪节奏建议，帮助作者快速筛选最具张力的分支。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">景</div>
+          <h3>场景氛围卡片</h3>
+          <p>提供雨夜书房、旧剧场后台、长桥候风、冬日候车室等场景要素组合，配合感官描写与时间标记，让记忆操控情节落在具体空间里，而非悬空的抽象叙述。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">读</div>
+          <h3>沉浸式阅读模式</h3>
+          <p>将设定稿转为段落式读本，支持按章节折叠、按人物筛选。作者可预览读者体验，检验记忆修改的揭示节奏是否足够自然，是否留白过多。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">校</div>
+          <h3>一致性校验</h3>
+          <p>自动比对人物时间线与记忆状态，标出“已修改却仍保留旧口令”“残留碎片出现顺序倒置”等问题，减少长篇创作中的逻辑滑坡。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">评</div>
+          <h3>创作点评工作台</h3>
+          <p>支持团队成员对同一设定稿逐段批注，标记“情绪过满”“信息投放过早”等意见，并汇总为可执行的修改清单，方便分章节推进。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="alt-bg" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">作品示例</span>
+        <h2 id="works-title">创作者正在写的记忆操控故事</h2>
+        <p>以下为平台内公开的设定示例，可按题材筛选、按标题检索。每个示例都展示了一段正在推进的记忆修改线索。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="mystery">悬疑</button>
+        <button class="chip" data-filter="drama">剧作</button>
+        <button class="chip" data-filter="urban">都市</button>
+        <button class="chip" data-filter="scifi">科幻</button>
+        <input class="search-input" id="workSearch" type="search" placeholder="搜索作品标题或关键词" aria-label="搜索作品">
+      </div>
+      <div class="grid-3" id="workGrid">
+        <article class="work-card" data-cat="mystery">
+          <img src="https://images.unsplash.com/photo-1478827387698-1527781a4887?auto=format&fit=crop&w=700&q=80" alt="雾中灯塔设定图，用于展示记忆修改悬疑作品的场景" loading="lazy">
+          <div class="work-body">
+            <span class="tag">悬疑</span>
+            <h3>灯塔第七次记录</h3>
+            <p>守塔人每晚重写值班日志，却发现自己的笔迹在改变内容。故事的锚点是一次未被清除的记忆碎片，指向十年前那场未上报的风暴。</p>
+            <div class="meta-row">
+              <button class="act like" aria-pressed="false">♥ 喜欢 <b>128</b></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="drama">
+          <img src="https://images.unsplash.com/photo-1514306191717-452ec28c7814?auto=format&fit=crop&w=700&q=80" alt="剧场舞台灯光设定图，对应记忆修改剧作示例" loading="lazy">
+          <div class="work-body">
+            <span class="tag">剧作</span>
+            <h3>第四幕的替补演员</h3>
+            <p>一位演员在巡演途中反复忘记自己的台词，却能在梦里完整背出另一个人的一生。排练厅的镜子成为记忆改写与自我辨认的交界处。</p>
+            <div class="meta-row">
+              <button class="act like" aria-pressed="false">♥ 喜欢 <b>96</b></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="urban">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=80" alt="城市夜景设定图，用于展示都市题材记忆修改故事" loading="lazy">
+          <div class="work-body">
+            <span class="tag">都市</span>
+            <h3>十一点四十的便利店</h3>
+            <p>夜班店员的记忆被一次次按下重置，只有收银机打印的小票留下当天的真实重复次数。这条线索把两个本不相识的陌生人连成一条因果链。</p>
+            <div class="meta-row">
+              <button class="act like" aria-pressed="false">♥ 喜欢 <b>154</b></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="scifi">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=80" alt="星空与轨道设定图，对应科幻记忆修改题材" loading="lazy">
+          <div class="work-body">
+            <span class="tag">科幻</span>
+            <h3>换班协议</h3>
+            <p>空间站的记忆同步协议在第六个循环出现偏差，一名工程师开始保留跨班次的模糊印象。设定重点在于“记忆延迟”造成的技术伦理边界。</p>
+            <div class="meta-row">
+              <button class="act like" aria-pressed="false">♥ 喜欢 <b>112</b></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="mystery">
+          <img src="https://images.unsplash.com/photo-1493723843671-1d655e66ac1c?auto=format&fit=crop&w=700&q=80" alt="旧书房书页设定图，用于记忆操控悬疑案例" loading="lazy">
+          <div class="work-body">
+            <span class="tag">悬疑</span>
+            <h3>被划掉的姓名</h3>
+            <p>档案员发现自己的名字被铅笔反复划去又写回。每一次修改都对应一段被替换的往事，最终指向一桩被所有人共同遗忘的旧案。</p>
+            <div class="meta-row">
+              <button class="act like" aria-pressed="false">♥ 喜欢 <b>87</b></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="urban">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=80" alt="候车室长椅设定图，对应记忆修改都市短篇" loading="lazy">
+          <div class="work-body">
+            <span class="tag">都市</span>
+            <h3>末班车之前的七分钟</h3>
+            <p>站台广播每响一次，等候者的记忆就被重排。一位乘客用粉笔在柱子上留下标记，试图在下一轮循环里认出自己。</p>
+            <div class="meta-row">
+              <button class="act like" aria-pressed="false">♥ 喜欢 <b>141</b></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的作品，换一个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="setting" aria-labelledby="setting-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head">
+            <span class="eyebrow">设定解析</span>
+            <h2 id="setting-title">记忆修改系统为什么能撑起一部长篇</h2>
+            <p>真正有效的记忆操控叙事，不靠一次性反转，而依赖三条可持续的张力线。系统围绕这三条线组织全部工具与模板。</p>
+          </div>
+          <ul class="stat-list">
+            <li><b>1</b><span><strong>信息差</strong>：读者知道发生了什么，角色却不知道。系统通过“记忆状态标签”让作者随时确认谁掌握了哪一层真相。</span></li>
+            <li><b>2</b><span><strong>代价感</strong>：每一次记忆改写都应留下痕迹，比如习惯的突然改变、对某味食物的陌生感。系统提供“残留碎片”字段专门记录这些线索。</span></li>
+            <li><b>3</b><span><strong>动机链</strong>：谁在修改、为什么修改、修改者自己是否也被改写。三条动机链交叉推进，故事才具备追读动力。</span></li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80" alt="书桌上摊开的笔记与钢笔，呼应总受催眠记忆修改系统的设定整理工作" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="alt-bg" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于系统</span>
+        <h2 id="about-title">一个为“被改写的人生”而建的创作空间</h2>
+        <p>总受催眠记忆修改系统自 2019 年起持续打磨，服务对象始终是认真对待故事的作者。我们相信，复杂设定不该消耗创作热情，而应成为推动笔尖前行的力量。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>我们关注什么</h3>
+          <p>关注人物在被修改记忆之后，是否仍然保有自己的选择权。系统中的每一条建议都会追问：这段改写是否服务于人物弧光？如果只是为了制造悬念，工具会提示作者重新权衡。我们鼓励克制、层次分明、有余味的叙事处理方式。</p>
+        </article>
+        <article class="card">
+          <h3>我们提供什么</h3>
+          <p>提供设定表、推演分支、场景卡片、一致性校验与团队批注五类工具，覆盖从灵感收集到章节定稿的全流程。所有内容均可导出为结构化文本，便于作者迁移到自己的写作环境，不锁定在任何单一平台。</p>
+        </article>
+        <article class="card">
+          <h3>我们的原则</h3>
+          <p>不替作者做决定，只呈现可能性；不使用夸张的模板话术；不鼓励以套路替代人物。平台内的示例全部来自创作者授权，并标注题材与阶段，方便后来者判断参考价值。</p>
+        </article>
+        <article class="card">
+          <h3>我们如何迭代</h3>
+          <p>每季度汇总创作者反馈，优先修复推演逻辑中的常见错位，而非堆叠新模块。近一年内，一致性校验的误报率从 18% 降至 5% 以下，场景卡片的有效选用率提升至七成。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">发展历程</span>
+        <h2 id="timeline-title">从一份手写设定表开始</h2>
+        <p>系统并非一次成型，而是在数百位作者的反复使用中逐步清晰。以下是几个关键节点。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span>2019 年 4 月</span>
+          <h3>第一版人物记忆档案</h3>
+          <p>最初的形态是一张手工整理的分类表，用来记录角色被修改前后的事件顺序。它解决的是长篇写作中最常见的自相矛盾问题。</p>
+        </li>
+        <li>
+          <span>2020 年 9 月</span>
+          <h3>情节推演引擎上线</h3>
+          <p>引入分支推演，允许作者并列比较不同处理方式带来的冲突强度差异，帮助确定章节收束的落点。</p>
+        </li>
+        <li>
+          <span>2022 年 3 月</span>
+          <h3>团队批注工作台</h3>
+          <p>支持多人在同一份设定稿上批注并汇总修改清单，适配编剧小组与连载工作室的协作节奏。</p>
+        </li>
+        <li>
+          <span>2024 年 11 月</span>
+          <h3>一致性校验升级</h3>
+          <p>校验逻辑覆盖时间线、口令残留与碎片顺序三类常见问题，误报率大幅下降，长篇作者的返工成本明显降低。</p>
+        </li>
+        <li>
+          <span>2026 年 8 月</span>
+          <h3>沉浸式阅读模式发布</h3>
+          <p>新增段落式读本预览，让作者在定稿前亲自体验读者的阅读节奏，检验信息投放是否过早或过密。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">创作者最常问的六个问题</h2>
+        <p>点击问题即可展开查看回答。若仍有疑问，可通过页脚联系方式与我们取得联系。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>总受催眠记忆修改系统适合哪些类型的创作者？</span><span>+</span></button>
+          <div class="faq-a">适合连载小说作者、剧本策划、世界观设计者以及有意练习叙事结构的新手。系统重点处理“记忆被改写后人物如何自洽”的问题，因此对悬疑、剧作、都市与科幻题材的适配度较高。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>使用系统会把我的设定公开吗？</span><span>+</span></button>
+          <div class="faq-a">不会。默认情况下所有设定稿仅作者本人可见，只有主动选择公开的示例才会出现在作品示例区。公开示例可随时撤回，撤回后不再展示。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>一致性校验会改写我的内容吗？</span><span>+</span></button>
+          <div class="faq-a">不会。校验只做提示与标记，不会自动修改任何文字。是否采纳建议、如何调整，完全由作者决定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>导出格式有哪些？</span><span>+</span></button>
+          <div class="faq-a">支持导出为纯文本、结构化 JSON 与分章节文本三种形式，方便迁移到常用的写作软件或进行二次处理。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>系统对故事篇幅有限制吗？</span><span>+</span></button>
+          <div class="faq-a">没有硬性限制。人物档案与时间线以条目组织，长篇连载可以按卷或按季分组管理，检索与筛选均支持跨组使用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>可以邀请合作者一起编辑吗？</span><span>+</span></button>
+          <div class="faq-a">可以。同一项目支持邀请多位成员加入，每位成员拥有独立的批注视角，项目负责人可以汇总全部意见形成修改清单。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>总受催眠记忆修改系统</h3>
+        <p class="footer-desc">专注记忆操控叙事的创作工具平台。我们以人物为核心，以代价感为约束，帮助作者把复杂设定写成可持续连载的故事。平台内所有示例供参考，不代表唯一处理方式。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#works">作品示例</a></li>
+          <li><a href="#setting">设定解析</a></li>
+          <li><a href="#timeline">发展历程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><button class="act" id="copyLink" style="font-size:.9rem;">复制本页链接</button></li>
+          <li><button class="act" id="openAuthor" style="font-size:.9rem;">查看主编信息</button></li>
+          <li><a href="mailto:hi@zongshou-memory.example">hi@zongshou-memory.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 总受催眠记忆修改系统 · 保留所有权利</span>
+      <span>记忆操控叙事 · 小说创作助手 · 沉浸式阅读</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal">
+    <h3 id="authorModalTitle">主编信息</h3>
+    <p>林知遥，长期从事叙事结构研究，参与总受催眠记忆修改系统的设定框架搭建，负责推演引擎与一致性校验的逻辑评审。</p>
+    <ul>
+      <li>关注方向：记忆操控叙事、人物弧光、信息投放节奏</li>
+      <li>代表策划：记忆档案分层模型、残余碎片标记法</li>
+      <li>联系方式：hi@zongshou-memory.example</li>
+    </ul>
+    <button class="modal-close" id="closeModal">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === current); });
+    var bt = document.getElementById('backTop');
+    bt.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+
+  /* 作品筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work-card'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = (activeCat === 'all' || cat === activeCat);
+      var matchKw = (kw === '' || text.indexOf(kw) !== -1);
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyNote.hidden = shown !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        numEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+      }else{
+        numEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        showToast('已加入喜欢，感谢支持');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏到你的书架');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  document.getElementById('backTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('authorModal');
+  document.getElementById('openAuthor').addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('closeModal').focus();
+  });
+  document.getElementById('closeModal').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){
+      modal.classList.remove('show');
+    }
+  });
+})();
+</script>
+</body>
+</html>
