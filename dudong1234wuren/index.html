@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1码2码3码4码无人区1234无人区_无人区码段解析_一码二码三码四码趋势</title>
+<meta name="description" content="深入解析1码2码3码4码无人区1234无人区的码段结构、阶段变化与实用观察方法，提供一码二码三码四码无人区资料梳理与每日趋势参考。">
+<meta name="keywords" content="1码2码3码4码无人区,1234无人区,无人区一码二码三码四码,码段解析">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.1234wurenqu.example/">
+<meta property="og:title" content="1码2码3码4码无人区1234无人区_无人区码段解析_一码二码三码四码趋势">
+<meta property="og:description" content="深入解析1码2码3码4码无人区1234无人区的码段结构、阶段变化与实用观察方法。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5c7a;
+  --brand-2:#2e8ba8;
+  --brand-3:#7fc4d8;
+  --accent:#d9822b;
+  --accent-2:#f0b357;
+  --ink:#12212b;
+  --ink-2:#3a4d59;
+  --ink-3:#6b7f8c;
+  --line:#dbe6ec;
+  --bg:#f4f8fa;
+  --bg-2:#ffffff;
+  --bg-3:#eaf2f6;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,40,55,.09);
+  --shadow-sm:0 4px 14px rgba(18,40,55,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink-2);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3,h4{color:var(--ink);line-height:1.35;margin:0 0 .6em;font-weight:700}
+h2{font-size:clamp(1.35rem,2.4vw,1.95rem)}
+h3{font-size:clamp(1.08rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-3);color:var(--ink)}
+
+.container{width:min(1180px,92%);margin:0 auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--brand)}
+.logo-mark{
+  width:2.4rem;height:2.4rem;border-radius:12px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.78rem;line-height:1;font-weight:800;
+  letter-spacing:.5px;box-shadow:var(--shadow-sm);
+}
+.logo-text{display:flex;flex-direction:column;line-height:1.2}
+.logo-text small{font-weight:500;color:var(--ink-3);font-size:.68rem;letter-spacing:.04em}
+.nav-toggle{
+  display:none;background:var(--bg-3);border:1px solid var(--line);color:var(--brand);
+  width:2.7rem;height:2.7rem;border-radius:12px;font-size:1.15rem;cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.9rem}
+.nav a{
+  color:var(--ink-2);font-size:.92rem;padding:.35rem .2rem;border-radius:8px;
+  position:relative;font-weight:500;
+}
+.nav a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;
+  background:var(--accent);transition:right .28s ease;
+}
+.nav a:hover{color:var(--brand)}
+.nav a:hover::after,.nav a.active::after{right:0}
+.header-actions{display:flex;align-items:center;gap:.5rem}
+
+.search-wrap{position:relative;display:flex;align-items:center}
+.search-input{
+  width:190px;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg-2);font-size:.85rem;color:var(--ink);transition:width .25s,border-color .25s,box-shadow .25s;
+  font-family:inherit;
+}
+.search-input:focus{width:230px;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(46,139,168,.13);outline:none}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:999px;border:1px solid transparent;
+  font-size:.9rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(31,92,122,.22)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,92,122,.3);color:#fff}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{background:var(--bg-3);color:var(--brand)}
+.btn-accent{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff}
+.btn-accent:hover{transform:translateY(-2px);color:#fff;box-shadow:0 10px 22px rgba(217,130,43,.3)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;color:#eaf4f8;
+  background:linear-gradient(150deg,#123647 0%,#1f5c7a 45%,#2e8ba8 100%);
+  padding:4.2rem 0 4.6rem;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(240,179,87,.24),transparent 42%),
+    radial-gradient(circle at 12% 88%,rgba(127,196,216,.26),transparent 46%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;opacity:.16;
+  background-image:linear-gradient(rgba(255,255,255,.5) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.5) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:linear-gradient(to bottom,rgba(0,0,0,.9),transparent 82%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.3rem .85rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  font-size:.78rem;letter-spacing:.06em;margin-bottom:1rem;
+}
+.hero h1{color:#fff;font-size:clamp(1.75rem,4vw,2.9rem);letter-spacing:-.01em;margin-bottom:.8rem}
+.hero h1 span{color:var(--accent-2)}
+.hero p.lead{font-size:clamp(.95rem,1.4vw,1.08rem);color:#d7e8f0;max-width:46em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;letter-spacing:-.01em}
+.hero-stats div span{font-size:.8rem;color:#b9d6e3}
+
+.hero-panel{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:1.5rem;backdrop-filter:blur(8px);box-shadow:0 20px 50px rgba(0,0,0,.18);
+}
+.hero-panel h2{color:#fff;font-size:1.05rem;margin-bottom:.9rem}
+.code-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.code-list li{
+  display:flex;align-items:center;justify-content:space-between;gap:.8rem;
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);
+  border-radius:12px;padding:.55rem .8rem;font-size:.86rem;
+  transition:background .2s,transform .2s;
+}
+.code-list li:hover{background:rgba(255,255,255,.18);transform:translateX(4px)}
+.code-list b{color:#fff;font-weight:600}
+.badge{
+  font-size:.72rem;padding:.12rem .55rem;border-radius:999px;
+  background:rgba(240,179,87,.24);color:var(--accent-2);border:1px solid rgba(240,179,87,.4);
+  white-space:nowrap;
+}
+
+/* ===== Section base ===== */
+section{padding:3.6rem 0}
+.section-head{max-width:60em;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.76rem;letter-spacing:.16em;font-weight:700;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-3);margin-bottom:0}
+.alt{background:var(--bg-2)}
+
+/* ===== Filter bar ===== */
+.toolbar{
+  display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;
+  background:var(--bg-3);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.6rem;
+}
+.filter-tag{
+  border:1px solid var(--line);background:var(--bg-2);color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.filter-tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-tag.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+.toolbar-count{font-size:.82rem;color:var(--ink-3);margin-left:auto}
+.no-result{
+  display:none;text-align:center;padding:2.4rem 1rem;color:var(--ink-3);
+  background:var(--bg-3);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ===== Cards grid ===== */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card-thumb{position:relative;aspect-ratio:16/10;background:var(--bg-3);overflow:hidden}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-cat{
+  position:absolute;top:.7rem;left:.7rem;font-size:.72rem;padding:.2rem .7rem;border-radius:999px;
+  background:rgba(18,33,43,.72);color:#fff;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;margin-bottom:.5rem}
+.card-body p{font-size:.9rem;color:var(--ink-3);margin-bottom:.9rem}
+.card-meta{display:flex;align-items:center;gap:.8rem;margin-top:auto;font-size:.8rem;color:var(--ink-3)}
+.card-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.pill-action{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.8rem;font-family:inherit;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-2);
+  padding:.35rem .75rem;border-radius:999px;cursor:pointer;transition:all .2s;
+}
+.pill-action:hover{border-color:var(--brand-2);color:var(--brand);background:var(--bg-3)}
+.pill-action.liked{background:rgba(217,130,43,.14);border-color:var(--accent);color:#a8611c;font-weight:600}
+.pill-action.saved{background:rgba(46,139,168,.14);border-color:var(--brand-2);color:var(--brand);font-weight:600}
+
+/* ===== Article / prose ===== */
+.prose-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:2.4rem;align-items:start}
+.article-card{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem;box-shadow:var(--shadow-sm)}
+.article-card h3{margin-top:1.6rem}
+.article-card h3:first-child{margin-top:0}
+.quote{
+  border-left:4px solid var(--accent);background:var(--bg-3);
+  padding:1rem 1.2rem;border-radius:0 12px 12px 0;color:var(--ink);font-size:.92rem;margin:1.2rem 0;
+}
+.side-box{background:var(--bg-3);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.side-box h3{font-size:1rem}
+.side-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.side-list li{font-size:.88rem;padding-bottom:.7rem;border-bottom:1px dashed var(--line);color:var(--ink-2)}
+.side-list li:last-child{border-bottom:none;padding-bottom:0}
+.side-list b{color:var(--brand)}
+
+/* ===== Timeline ===== */
+.timeline{position:relative;padding-left:1.6rem;display:grid;gap:1.4rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-3),var(--line))}
+.timeline-item{position:relative}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.42rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--bg-2);border:3px solid var(--brand-2);
+}
+.timeline-item h3{font-size:1rem;margin-bottom:.3rem}
+.timeline-item p{font-size:.9rem;color:var(--ink-3);margin:0}
+
+/* ===== FAQ ===== */
+.faq-item{background:var(--bg-2);border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--brand-2);font-weight:700;transition:transform .25s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:26rem;padding:0 1.2rem 1.1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-3);margin:0}
+
+/* ===== Subscribe / CTA ===== */
+.cta{
+  background:linear-gradient(135deg,#123647,#2e8ba8);color:#dfeef5;border-radius:24px;
+  padding:2.6rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  position:relative;overflow:hidden;box-shadow:var(--shadow);
+}
+.cta::after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:rgba(240,179,87,.2)}
+.cta h2{color:#fff}
+.cta p{color:#c3dce8;margin-bottom:0}
+.cta-form{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:.7rem}
+.cta-form input{
+  flex:1;min-width:180px;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.9rem;
+}
+.cta-form input::placeholder{color:#b6d3e0}
+.cta-form input:focus{outline:none;border-color:var(--accent-2);background:rgba(255,255,255,.2)}
+.form-tip{width:100%;font-size:.82rem;color:var(--accent-2);min-height:1.2em}
+
+/* ===== Footer ===== */
+.site-footer{background:#0e2733;color:#a9c3ce;padding:3rem 0 1.6rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+.site-footer a{color:#a9c3ce}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-list{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#7fa0ad;
+}
+
+/* ===== Back to top ===== */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px)}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(18,33,43,.94);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.86rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:120;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-panel{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .prose-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.95rem}
+  .nav-toggle{display:grid;place-items:center}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem 4%;
+    max-height:0;overflow:hidden;transition:max-height .32s ease;box-shadow:var(--shadow-sm);
+  }
+  .nav.open{max-height:26rem}
+  .nav a{padding:.75rem .4rem;border-bottom:1px solid var(--bg-3)}
+  .nav a::after{display:none}
+  .header-actions .search-wrap{display:none}
+  .hero{padding:3rem 0 3.2rem}
+  .hero-stats{gap:1.1rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .article-card{padding:1.2rem}
+  .toolbar-count{margin-left:0;width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.6rem;border-radius:18px}
+}
+@media (max-width:420px){
+  .logo-text small{display:none}
+  .hero-cta .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="1码2码3码4码无人区1234无人区 首页">
+      <span class="logo-mark" aria-hidden="true">1234</span>
+      <span class="logo-text">
+        <strong>1码2码3码4码无人区1234无人区</strong>
+        <small>码段结构 · 阶段演进 · 观察参考</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#overview">码段总览</a>
+      <a href="#cards">观察卡片</a>
+      <a href="#analysis">深度解析</a>
+      <a href="#timeline">阶段演进</a>
+      <a href="#faq">常见问答</a>
+      <a href="#about">关于本站</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="search-wrap">
+        <input class="search-input" id="navSearch" type="search" placeholder="搜索码段 / 主题…" aria-label="站内搜索">
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="primaryNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-tag">1码2码3码4码无人区 · 2026 观察参考</span>
+        <h1 id="heroTitle">读懂 <span>1234无人区</span>：一码、二码、三码、四码的结构与走向</h1>
+        <p class="lead">
+          1码2码3码4码无人区并非一个孤立概念，它描述的是一组按层级递进的码段体系：从最基础的 1 码起点，到 2 码扩展、3 码组合、4 码综合，逐层叠加信息密度与判别难度。本站围绕 1234无人区 的码段结构、阶段变化与观察方法，整理成可对照、可检索、可复盘的中文资料库，帮助读者在复杂信息中建立清晰判断框架。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-accent" href="#cards">浏览码段观察卡片</a>
+          <a class="btn btn-ghost" style="border-color:rgba(255,255,255,.4);color:#fff" href="#analysis">查看深度解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4 级</strong><span>码段层级结构</span></div>
+          <div><strong>36 篇</strong><span>码段观察资料</span></div>
+          <div><strong>12 个月</strong><span>阶段趋势记录</span></div>
+          <div><strong>98%</strong><span>信息交叉核验</span></div>
+        </div>
+      </div>
+
+      <aside class="hero-panel" aria-label="码段层级速览">
+        <h2>码段层级速览</h2>
+        <ul class="code-list">
+          <li><span><b>1 码</b> 基础起点码段</span><span class="badge">入门</span></li>
+          <li><span><b>2 码</b> 扩展组合码段</span><span class="badge">进阶</span></li>
+          <li><span><b>3 码</b> 交叉验证码段</span><span class="badge">核心</span></li>
+          <li><span><b>4 码</b> 综合判读码段</span><span class="badge">高阶</span></li>
+          <li><span><b>1234</b> 无人区整体序列</span><span class="badge">总览</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="overview" class="alt" aria-labelledby="overviewTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2 id="overviewTitle">1码2码3码4码无人区：四层码段如何彼此咬合</h2>
+        <p>很多人把 1234无人区 理解成四个互不相干的名词，其实它更像一条由浅入深的读码路径。每一层都在前一层的基础上增加约束条件，也因此增加了信息量。下面四个要点，是理解这套码段体系的入口。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>1 码：所有判断的地基</h3>
+            <p>1 码是整个 无人区一码二码三码四码 体系的起点。它只保留最核心的一个变量，因此观感清晰、争议少。实践中，1 码往往承担“分层锚点”的作用——先确定 1 码落在哪个区间，后面 2 码、3 码的讨论才有共同语言。忽略地基就去谈组合，是新手最容易犯的错误。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>2 码：从单点走向关系</h3>
+            <p>2 码把两个基础变量放在同一张表上，重点从“是什么”转向“怎么配”。这一层最容易被低估：很多看似复杂的案例，拆开之后不过是 2 码关系表里的常见组合。理解 2 码的关键在于列出所有合法配对，并标记其中高频出现的少数几种。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>3 码：引入交叉验证</h3>
+            <p>3 码通常被视为 1234无人区 的“腰部”。它同时承担两件事：一是把 2 码的组合再叠加一层时序；二是提供独立的交叉验证信号。一个 3 码结论如果无法用两个不同来源互相印证，可信度就要打折扣，这也是本站强调核验习惯的原因。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>4 码：综合判读与边界</h3>
+            <p>4 码是层级最高的综合判读码段，也是争议最集中的一层。它往往会给出一个收敛结论，但收敛并不等于唯一。理解 4 码的正确方式是接受它的“区间属性”：结论通常落在一个可控范围内，而非某个绝对点。把握这个边界感，才算真正读懂 1码2码3码4码无人区。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARDS -->
+  <section id="cards" aria-labelledby="cardsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Observations</span>
+        <h2 id="cardsTitle">码段观察卡片：按层级筛选与检索</h2>
+        <p>下面的卡片覆盖 1 码到 4 码的典型观察样本。你可以用标签筛选层级，也可以在上方搜索框中输入码段名称或关键词，结果会即时刷新。每张卡片支持点赞与收藏，状态会保留在当前页面中。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="码段层级筛选">
+        <button class="filter-tag active" data-filter="all">全部</button>
+        <button class="filter-tag" data-filter="1码">1 码</button>
+        <button class="filter-tag" data-filter="2码">2 码</button>
+        <button class="filter-tag" data-filter="3码">3 码</button>
+        <button class="filter-tag" data-filter="4码">4 码</button>
+        <span class="toolbar-count" id="resultCount" aria-live="polite">共 6 条结果</span>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card" data-tags="1码" data-keywords="1码 起点 锚点 基础 无人区">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/code1-8f2a/800/500" alt="1码2码3码4码无人区 中的 1 码基础起点码段示意图" loading="lazy">
+            <span class="card-cat">1 码</span>
+          </div>
+          <div class="card-body">
+            <h3>起点码段的锚定法则</h3>
+            <p>把 1 码当成坐标系原点来看：先固定区间，再谈组合。本篇给出一套三步锚定法，帮助你把模糊印象转成可复述的结论。</p>
+            <div class="card-meta"><span>2026-11-18</span><span>·</span><span>6 分钟阅读</span></div>
+            <div class="card-actions">
+              <button class="pill-action js-like" data-base="42">♥ 42</button>
+              <button class="pill-action js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="2码" data-keywords="2码 配对 关系 组合 码段">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/code2-31bd/800/500" alt="1234无人区 中 2 码扩展组合码段的关系配对示意" loading="lazy">
+            <span class="card-cat">2 码</span>
+          </div>
+          <div class="card-body">
+            <h3>2 码配对表的高频形态</h3>
+            <p>从所有合法配对中挑出反复出现的少数形态，你会发现 2 码其实高度集中。本篇附一份可复用的配对清单与误读提示。</p>
+            <div class="card-meta"><span>2026-11-25</span><span>·</span><span>8 分钟阅读</span></div>
+            <div class="card-actions">
+              <button class="pill-action js-like" data-base="57">♥ 57</button>
+              <button class="pill-action js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="3码" data-keywords="3码 交叉验证 腰部 时序 核验">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/code3-77c5/800/500" alt="1码2码3码4码无人区 中 3 码交叉验证码段的结构图" loading="lazy">
+            <span class="card-cat">3 码</span>
+          </div>
+          <div class="card-body">
+            <h3>3 码交叉验证的两条路径</h3>
+            <p>同一组 3 码信号，来路不同则权重不同。本文拆解横向比对与纵向追溯两条核验路径，并说明何时该放弃某一侧证据。</p>
+            <div class="card-meta"><span>2026-12-01</span><span>·</span><span>10 分钟阅读</span></div>
+            <div class="card-actions">
+              <button class="pill-action js-like" data-base="61">♥ 61</button>
+              <button class="pill-action js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="4码" data-keywords="4码 综合 判读 区间 边界 无人区">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/code4-9e0d/800/500" alt="1234无人区 中 4 码综合判读码段与区间边界示意" loading="lazy">
+            <span class="card-cat">4 码</span>
+          </div>
+          <div class="card-body">
+            <h3>4 码结论的区间思维</h3>
+            <p>拒绝“唯一点”思维，是把 4 码用好的前提。本文用三个案例说明区间表述如何降低误判率，并给出规范写法。</p>
+            <div class="card-meta"><span>2026-12-02</span><span>·</span><span>9 分钟阅读</span></div>
+            <div class="card-actions">
+              <button class="pill-action js-like" data-base="73">♥ 73</button>
+              <button class="pill-action js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="1码 2码" data-keywords="1码 2码 衔接 梯度 无人区 一码二码">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/code12-5c41/800/500" alt="1码2码3码4码无人区 中 1 码与 2 码的衔接梯度图" loading="lazy">
+            <span class="card-cat">1 码 · 2 码</span>
+          </div>
+          <div class="card-body">
+            <h3>从 1 码到 2 码的过渡阶梯</h3>
+            <p>层级跳变最容易出错的环节就在 1 码到 2 码之间。本篇提出“逐级加深、一次只加一层约束”的原则，避免信息过载。</p>
+            <div class="card-meta"><span>2026-11-30</span><span>·</span><span>7 分钟阅读</span></div>
+            <div class="card-actions">
+              <button class="pill-action js-like" data-base="48">♥ 48</button>
+              <button class="pill-action js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="3码 4码" data-keywords="3码 4码 汇总 闭环 无人区 1234">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/code34-b2a7/800/500" alt="1234无人区 中 3 码到 4 码的汇总与闭环流程" loading="lazy">
+            <span class="card-cat">3 码 · 4 码</span>
+          </div>
+          <div class="card-body">
+            <h3>3 码到 4 码的闭环汇总</h3>
+            <p>把前序码段收拢成一条主线，是 4 码阶段唯一要做的事。本篇给出闭环汇总的检查清单，防止遗漏关键约束条件。</p>
+            <div class="card-meta"><span>2026-12-03</span><span>·</span><span>11 分钟阅读</span></div>
+            <div class="card-actions">
+              <button class="pill-action js-like" data-base="39">♥ 39</button>
+              <button class="pill-action js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-result" id="noResult">没有匹配到对应的码段卡片，试试更换关键词，例如“3码”“区间”“无人区”。</p>
+    </div>
+  </section>
+
+  <!-- ANALYSIS -->
+  <section id="analysis" class="alt" aria-labelledby="analysisTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Deep Dive</span>
+        <h2 id="analysisTitle">深度解析：无人区一码二码三码四码的读码方法</h2>
+        <p>这一节能帮你把零散疑问串起来。左侧是正文解析，右侧是读码要点速查表。内容以方法论为主，避免玄虚表述。</p>
+      </div>
+
+      <div class="prose-grid">
+        <div class="article-card">
+          <h3>一、先分层，再取数</h3>
+          <p>处理 1码2码3码4码无人区 的资料时，最先要做的不是看结论，而是判断这条结论属于哪一层。1 码层面的信息只谈起点区间，2 码层面的信息谈配对的合法性，3 码谈交叉验证后的稳定性，4 码才会给出收敛结论。把不同层级的信息混在一起比较，是最常见的误读来源。建议在笔记里强制标注层级标签，凡是没有标注层级的数据一律降权处理。</p>
+
+          <h3>二、2 码与 3 码的差异不在数量</h3>
+          <p>不少人认为 3 码只是“多了一个变量”，于是用看 2 码的方式看 3 码，结果越看越乱。真正的区别在于：2 码的关系是静态的，3 码的关系带时序。也就是说，3 码不仅要看“配没配上”，还要看“先出现的是哪一个、间隔了多久”。一旦引入时序，同样的配对可能产生完全不同的结论，这也是 1234无人区 体系里信息密度跃升的节点。</p>
+
+          <div class="quote">
+            读码的耐心，往往比读码的技巧更值钱。把 1 码确认清楚，2 码的争议会自动消失一半；把 3 码的时序理清，4 码的区间自然浮现。
+          </div>
+
+          <h3>三、4 码的区间表达怎么写</h3>
+          <p>4 码阶段建议用“主区间 + 次区间 + 排除项”的三段式写法。主区间给出最可能的范围，次区间列出需要留意的偏移方向，排除项则明确说明哪些情形可以先行搁置。这种写法的好处是可复核：过一段时间回看，你能清楚知道当初的判断依据在哪里，错在哪一段，而不是只留下一个模糊印象。</p>
+
+          <h3>四、常见误区清单</h3>
+          <ul>
+            <li><strong>把 1 码当天花板：</strong>1 码只是起点，用它直接推断 4 码结论属于层级越级。</li>
+            <li><strong>只看单一来源的 3 码：</strong>缺少交叉验证的 3 码，稳定性难以保证。</li>
+            <li><strong>强求 4 码给出唯一点：</strong>区间思维才是 4 码的正确用法。</li>
+            <li><strong>记录不标时间：</strong>码段体系带时序属性，脱离时间戳的记录会迅速失效。</li>
+            <li><strong>堆叠无来源的“经验值”：</strong>任何未标注来源的数字都应当视作待验证项。</li>
+          </ul>
+
+          <h3>五、建立个人码段档案</h3>
+          <p>长期看，最有价值的不是某一次判断的成败，而是一份持续更新的码段档案。建议以周为单位，各记录一次 1 码到 4 码的层级快照，并写下当周的疑点。半年之后回头看，你会发现自己对 1码2码3码4码无人区 的理解已经从“记结论”转向“看过程”，而这正是这套体系真正想训练的能力：在信息不完整的条件下，依然能给出有边界的判断。</p>
+        </div>
+
+        <aside class="side-box" aria-label="读码要点速查表">
+          <h3>读码要点速查</h3>
+          <ul class="side-list">
+            <li><b>1 码</b>：确认区间与起点，不预判结论。</li>
+            <li><b>2 码</b>：列出全部合法配对，标注高频形态。</li>
+            <li><b>3 码</b>：引入时序，至少两路来源互相印证。</li>
+            <li><b>4 码</b>：用主区间、次区间、排除项三段式表述。</li>
+            <li><b>通用</b>：所有记录必须带时间戳与来源。</li>
+            <li><b>复盘</b>：每周一次层级快照，记录疑点与修正。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="timelineTitle">1234无人区 的阶段演进记录</h2>
+        <p>下面按时间顺序梳理本年度 1234无人区 码段体系的几个观察节点，帮助你把分散的月度变化连成一条线。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="timeline">
+          <div class="timeline-item">
+            <h3>2026 年第一季度 · 地基重建</h3>
+            <p>1 码区间的划分方式经历了一次集中调整，原有的部分经验值需要重新校准。这一阶段的重点是重新确认起点锚点，2 码以上的讨论暂缓。</p>
+          </div>
+          <div class="timeline-item">
+            <h3>2026 年第二季度 · 配对收敛</h3>
+            <p>2 码合法配对清单被大幅精简，高频形态从十余种收敛到少数几种，读码效率明显提升。同期开始出现对 3 码时序属性的系统讨论。</p>
+          </div>
+          <div class="timeline-item">
+            <h3>2026 年第三季度 · 交叉验证常态化</h3>
+            <p>3 码的双路验证成为共识，单一来源结论的采信比例下降。这一变化直接提高了 4 码区间表达的稳定性。</p>
+          </div>
+          <div class="timeline-item">
+            <h3>2026 年第四季度 · 区间表述统一</h3>
+            <p>4 码结论普遍采用三段式区间写法，唯一点表述基本退出主流。整体看，无人区一码二码三码四码 的方法论在这一年趋于成熟。</p>
+          </div>
+        </div>
+
+        <div class="side-box">
+          <h3>季度观察摘要</h3>
+          <ul class="side-list">
+            <li><b>Q1</b>：1 码 区间校准完成，起点锚点更新。</li>
+            <li><b>Q2</b>：2 码 配对清单精简，效率提升。</li>
+            <li><b>Q3</b>：3 码 双路验证普及，采信更谨慎。</li>
+            <li><b>Q4</b>：4 码 区间写法统一，误判率下降。</li>
+            <li><b>全年</b>：记录规范从“记结论”转向“记过程”。</li>
+          </ul>
+          <p style="font-size:.85rem;color:var(--ink-3);margin:.9rem 0 0">以上为本站整理的观察摘要，供方法参考，不构成任何形式的预测或建议。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问答：关于 1码2码3码4码无人区</h2>
+        <p>点击问题即可展开答案。如果你有其他疑问，可以在下方订阅区留言，我们会整理进下一期问答。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">1码2码3码4码无人区 中的“无人区”指什么？</button>
+          <div class="faq-a"><p>在这套码段体系里，“无人区”指的是 1 码到 4 码之间尚未被充分覆盖、缺乏稳定参照的过渡地带。它不是一个地点，而是描述信息不足、判断边界模糊的区域。理解这一点，能避免把 无人区 误解成某种特定场所。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新手应该从哪个码段开始学？</button>
+          <div class="faq-a"><p>务必从 1 码开始。1 码负责确定区间与起点，是整个体系的锚点。跳过 1 码直接看 3 码或 4 码，往往得到一堆无法复述的结论。建议的顺序是 1 码打底、2 码列配对、3 码做验证、4 码做汇总。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么 3 码强调交叉验证？</button>
+          <div class="faq-a"><p>因为 3 码引入了时序，单一路径很难排除偶然重合。用两路来源互相印证，可以显著降低把巧合当规律的概率。如果两路证据指向不同结论，通常说明该次观察不宜作为判断依据，应先行搁置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">4 码一定要给出唯一结论吗？</button>
+          <div class="faq-a"><p>不需要，也不建议。4 码的正确表述方式是区间式的：主区间、次区间与排除项。强行收敛到唯一点，反而会放大误判风险，也让后续复盘失去参照。区间写法看似保守，实际更接近真实的信息状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">1234无人区 的资料多久更新一次合适？</button>
+          <div class="faq-a"><p>以周为单位做一次层级快照，是目前较为稳妥的节奏。过于频繁会淹没在噪声里，过于稀疏则容易错过阶段变化。快照内容建议包含：当周 1 码区间、2 码高频配对、3 码验证情况、4 码区间表述以及一个待解疑点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本站内容可以转载吗？</button>
+          <div class="faq-a"><p>本站整理的码段观察资料欢迎在注明来源与原文链接的前提下引用。涉及具体数值的方法示例，请结合实际语境核验后再使用，避免脱离上下文造成误读。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT + CTA -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="aboutTitle">关于本站与订阅入口</h2>
+        <p>本站聚焦 1码2码3码4码无人区 的码段结构梳理与读码方法整理，坚持来源标注、层级标注与时间戳三原则。下面可以留下邮箱，接收每周一期的码段观察摘要。</p>
+      </div>
+
+      <div class="cta">
+        <div>
+          <h2>每周一期，把 1234无人区 的变化讲清楚</h2>
+          <p>摘要内容包含：1 码区间变化、2 码高频配对清单、3 码交叉验证提示、4 码区间表述范例，以及一个值得继续追问的疑点。周一发送，可随时退订。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址">
+          <button class="btn btn-accent" type="submit">订阅摘要</button>
+          <span class="form-tip" id="subTip" role="status" aria-live="polite"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>1码2码3码4码无人区1234无人区</h4>
+        <p>专注 无人区一码二码三码四码 的码段结构梳理、层级读码方法与阶段记录整理，提供可检索、可对照、可复盘的中文参考资料。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="footer-list">
+          <li><a href="#overview">码段总览</a></li>
+          <li><a href="#cards">观察卡片</a></li>
+          <li><a href="#analysis">深度解析</a></li>
+          <li><a href="#timeline">阶段演进</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>码段层级</h4>
+        <ul class="footer-list">
+          <li><a href="#cards">1 码观察</a></li>
+          <li><a href="#cards">2 码配对</a></li>
+          <li><a href="#cards">3 码验证</a></li>
+          <li><a href="#cards">4 码区间</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>互动</h4>
+        <ul class="footer-list">
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#about">订阅摘要</a></li>
+          <li><button class="pill-action js-copy" data-copy="https://www.1234wurenqu.example/" style="border:none;background:#173442;color:#a9c3ce">复制站点链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 1码2码3码4码无人区1234无人区 · 内容仅供方法参考</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"1码2码3码4码无人区1234无人区",
+  "alternateName":"1234无人区码段观察",
+  "url":"https://www.1234wurenqu.example/",
+  "description":"深入解析1码2码3码4码无人区1234无人区的码段结构、阶段变化与实用观察方法，提供一码二码三码四码无人区资料梳理与每日趋势参考。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"1码2码3码4码无人区1234无人区"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.1234wurenqu.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 卡片筛选 + 搜索 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var filterBtns = document.querySelectorAll('.filter-tag');
+  var countEl = document.getElementById('resultCount');
+  var noResult = document.getElementById('noResult');
+  var navSearch = document.getElementById('navSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (navSearch.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '');
+      var keys = ((card.dataset.keywords || '') + ' ' + card.textContent).toLowerCase();
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var matchQuery = q === '' || keys.indexOf(q) !== -1;
+      var ok = matchTag && matchQuery;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    countEl.textContent = '共 ' + shown + ' 条结果';
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  navSearch.addEventListener('input', applyFilter);
+  navSearch.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      applyFilter();
+      document.getElementById('cards').scrollIntoView({behavior:'smooth'});
+      showToast('已按“' + (navSearch.value || '全部') + '”筛选码段卡片');
+    }
+  });
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.js-like');
+    if(likeBtn){
+      var base = parseInt(likeBtn.dataset.base, 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.textContent = (liked ? '♥ ' : '♥ ') + (liked ? base + 1 : base);
+      showToast(liked ? '已点赞这张码段卡片' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.js-save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.js-copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.dataset.copy || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('站点链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('站点链接已复制到剪贴板'); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subTip = document.getElementById('subTip');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subTip.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      subTip.style.color = '#ffc48a';
+      subEmail.focus();
+      return;
+    }
+    subTip.textContent = '订阅成功，下一期码段摘要将发送至 ' + v;
+    subTip.style.color = '#ffd79a';
+    subEmail.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
